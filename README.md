@@ -19,4 +19,5 @@ Discord‑бот, который получает текущую погоду и
 DISCORD_WEBHOOK="https://discord.com/api/webhooks/..."
 
 ## Запуск
-python main.py
+```python main.py
+```
